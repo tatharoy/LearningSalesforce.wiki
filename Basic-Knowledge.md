@@ -6,3 +6,11 @@
 * there are readymade workflows in SF, the use case and cons are n the image below
  
 <img width="1087" height="575" alt="Screenshot 2025-09-21 at 9 44 59 AM" src="https://github.com/user-attachments/assets/f3cbf995-6612-4f0e-9d43-125d761388dc" />
+
+# Apex
+
+* Apex is exactly like Java, just that it runs inside the Salesforce platform and not JVM
+* All concepts of variables, classes, methods, modifiers, conditional statements, loops, comments are same. Instead of Sysouts, System.debug is used for logging
+* THere are concepts of annotations, few imp annotations are
+  * @AuraEnabled - used for UI from Aura (another framework) or LightningWeb components.
+  *  
