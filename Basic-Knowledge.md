@@ -13,4 +13,5 @@
 * All concepts of variables, classes, methods, modifiers, conditional statements, loops, comments are same. Instead of Sysouts, System.debug is used for logging
 * THere are concepts of annotations, few imp annotations are
   * @AuraEnabled - used for UI from Aura (another framework) or LightningWeb components.
-  *  
+  *  Other annotations are below
+<img width="441" height="424" alt="Screenshot 2025-09-21 at 8 12 16 PM" src="https://github.com/user-attachments/assets/e4297220-1dd5-40b1-944b-ecce514c3801" />
